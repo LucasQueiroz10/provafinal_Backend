@@ -1,0 +1,6 @@
+# Lucas Queiroz Costa
+__pycache__/
+*.pyc
+venv/
+.venv/
+biblioteca_teste.db
